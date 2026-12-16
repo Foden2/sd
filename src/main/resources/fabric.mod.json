@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "aurora_visuals",
+  "version": "${version}",
+  "name": "Aurora Visuals",
+  "description": "Клиентские визуальные эффекты и HUD",
+  "environment": "client",
+  "entrypoints": { "client": ["aurora.AuroraClient"] },
+  "depends": { "minecraft": "~26.3", "java": ">=25", "fabricloader": ">=0.20.1", "fabric-api": "*" }
+}
